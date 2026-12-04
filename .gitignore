@@ -1,0 +1,43 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Azure credentials
+.azure/
+.azureml/
+credentials.json
+secrets.json
+
+# Databricks
+.databrickscfg
+.databricks/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
